@@ -1,0 +1,16 @@
+{
+  "name": "Projeto 2027 Privado",
+  "short_name": "Projeto 2027",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f5f2ec",
+  "theme_color": "#263a32",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+PROJETO 2027 PRIVADO — PROTÓTIPO
+
+Este pacote é um protótipo PWA estático para teste no iPhone.
+- Não possui analytics, anúncios, APIs ou conexões de terceiros no código.
+- Registros são cifrados localmente no navegador com AES-GCM 256 bits e PBKDF2-SHA-256 (310.000 iterações).
+- A senha não é transmitida nem armazenada.
+- Backup exportado permanece cifrado.
+- Se esquecer a senha, não há recuperação.
+- Fotos ficam dentro do conjunto de dados cifrado; limite de 1,2 MB por imagem nesta versão.
+
+IMPORTANTE:
+1. Este ZIP não é um app iOS nativo nem está publicado.
+2. Para instalar como PWA no iPhone, os arquivos precisam ser hospedados em HTTPS. A hospedagem recebe os arquivos estáticos do app, mas o código não envia os registros do usuário. Escolha hospedagem confiável e independente; para máxima privacidade, não use armazenamento/sincronização em nuvem.
+3. O modo offline só fica disponível após abrir uma vez com internet e o service worker ser instalado.
+4. Armazenamento do navegador pode ser apagado pelo iOS; exporte backups cifrados periodicamente.
+5. A proteção depende também do iPhone, do Safari e da senha. Não é auditoria de segurança profissional.
+6. A análise de alimentos por IA não está incluída; calorias são informadas manualmente.
